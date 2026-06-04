@@ -1,2 +1,41 @@
 # aula06
 Programa simples em linguagem C para praticar entrada e saída de dados. O usuário informa idade, altura, inicial do nome e responde a uma pergunta sobre programação. Ao final, o programa exibe os dados informados e calcula a idade para o próximo ano.
+#include <stdio.h>
+
+
+
+int main(void) {
+int idade;
+float altura;
+char inicial; 
+char resposta;
+
+puts("=== Cadastro simples em C ===");
+
+printf("Digite sua idade:   ");
+scanf ("%d", &idade);
+
+printf("Digite sua altura (exemplo: 1.70): ");
+scanf("%f", &altura );
+
+printf("Digite a inicial do seu nome: ");
+scanf("%c", &inicial);
+
+
+getc(stdin);
+
+printf("Voce gosta de programacao? (s/n): ");
+resposta = getc(stdin);
+
+idade = idade = +1;
+
+printf("\n=== Resultado === \n");
+printf("nO PROXIMO ano, voce tera %d anos. \n", idade);
+printf("Sua altura informada foi %.2f m. \n", altura);
+printf("A inicial do seu nome e %c. \n", inicial);
+printf("Sua Resposta foi %c, \n", resposta);
+
+
+puts("Programa encerrado com sucesso.");
+return  (0);
+}
